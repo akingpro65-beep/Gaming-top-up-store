@@ -1,0 +1,6 @@
+{
+  "name": "Gaming Topup Store",
+  "description": "Secure game currency top-up portal for Free Fire Diamonds, Blood Strike Gold, PUBG Mobile UC, and Call of Duty Mobile CP, complete with a secure express-backend payment gateway simulation and transaction ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
